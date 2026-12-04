@@ -8,7 +8,7 @@ const alternateSongs = [
   [2, 'Vuelve', 'Ricky Martin', 'https://acordes.lacuerda.net/ricky_martin/vuelve.shtml'],
   [2, 'El puñal', 'La Derecha', 'https://tabs.ultimate-guitar.com/tab/1538134'],
   [2, 'En el muelle de San Blas', 'Maná', 'https://tabs.ultimate-guitar.com/tab/7545'],
-  [2, 'Y volveré', 'Los Bunkers', 'https://tabs.ultimate-guitar.com/tab/los-bunkers/y-volvere-chords-1077695'],
+  [2, 'Y volveré', 'Los Bunkers', 'https://acordes.lacuerda.net/angeles_negros/y_volvere-4.shtml'],
   [3, 'Jump', 'Van Halen', 'https://tabs.ultimate-guitar.com/tab/van-halen/jump-chords-797197'],
   [3, 'No podrás', 'Cristian Castro', 'https://tabs.ultimate-guitar.com/tab/4257787'],
   [3, 'Hysteria', 'Def Leppard', 'https://tabs.ultimate-guitar.com/tab/def-leppard/hysteria-chords-323049'],
