@@ -43,6 +43,7 @@ const allowedSources = new Map([
   ['es.ultimate-guitar.com', 'Ultimate Guitar'],
   ['acordes.lacuerda.net', 'La Cuerda'],
   ['www.guitarparty.com', 'Guitar Party']
+
 ]);
 
 function sourceDetails(url) {
