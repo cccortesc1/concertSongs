@@ -1,6 +1,6 @@
-# Noche de egresados · Nefrología FUCS
+# Feria de Emprendimiento · Trasplantados de Nefrología · Starry Jaguar Band
 
-Micrositio móvil para acompañar el concierto de egresados del 10 de septiembre. Reúne el guion y las 20 canciones en un único recorrido vertical: cada canción tiene una intervención de presentación, con momentos de aplauso, dedicatorias y participación del público para dar aire al show. Después aparecen sus acordes y un espacio para la letra de escenario.
+Micrositio móvil para acompañar el concierto de la Starry Jaguar Band en la Feria de Emprendimiento de pacientes trasplantados de nefrología, el viernes 4 de diciembre en el parqueadero de la Clínica Universitaria Colombia (Sanitas). Reúne el guion y las 16 canciones en un único recorrido vertical: cada canción tiene una intervención de presentación que asocia su letra con las segundas oportunidades, los donantes y el espíritu emprendedor de la feria. Después aparecen sus acordes y un espacio para la letra de escenario.
 
 ## Uso local
 
@@ -16,8 +16,8 @@ El encabezado permite cambiar en cualquier momento entre las distintas vistas:
 
 - **Opción actual:** referencias de Cifra Club y La Cuerda junto al guion completo.
 - **Cifra + discurso (`cifra.html`):** recorrido ligero con todo el discurso intercalado y enlaces directos a Cifra Club y La Cuerda que se abren en una pestaña nueva.
-- **Opción alterna (`alt.html`):** todo el discurso intercalado con las mismas 20 canciones, en las Cuatro tandas, y enlaces seguros para abrir Ultimate Guitar y La Cuerda en una pestaña nueva. No intenta embeber estos proveedores porque bloquean la carga dentro de otros sitios.
-- **PDF + discurso (`pdf.html`):** todo el discurso intercalado con 20 visores locales, uno por canción. Los archivos se añaden en `pdf-canciones/` usando los nombres documentados en `pdf-canciones/README.md`.
+- **Opción alterna (`alt.html`):** todo el discurso intercalado con las mismas 16 canciones, en las tres tandas, y enlaces seguros para abrir Ultimate Guitar y La Cuerda en una pestaña nueva. No intenta embeber estos proveedores porque bloquean la carga dentro de otros sitios.
+- **PDF + discurso (`pdf.html`):** todo el discurso intercalado con 16 visores locales, uno por canción. Los archivos se añaden en `pdf-canciones/` usando los nombres documentados en `pdf-canciones/README.md`.
 - **Cancionero anterior (`cancionero.pdf`):** guía compacta de acordes que se conserva como descarga de respaldo.
 
 Los mapas armónicos están pensados como ayudas rápidas de escenario: antes del concierto se deben confirmar repeticiones, cortes y tonalidades definitivas con el arreglo de la banda.
