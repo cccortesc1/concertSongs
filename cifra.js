@@ -12,7 +12,7 @@ const songs = [
   { set: 3, title: 'Jump', artist: 'Van Halen', key: 'C', url: 'https://www.cifraclub.com/van-halen/jump/', parts: [['Intro','C · F · G · C'],['Estrofa','C · F · G'],['Pre-coro','F · G · Am · G'],['Coro','C · F · G · C'],['Solo / salida','Am · G · F · G']] },
   { set: 3, title: 'No podrás', artist: 'Cristian Castro', key: 'C', url: 'https://www.cifraclub.com/castro-cristian/no-podras/', parts: [['Intro','C · Em · F · G'],['Estrofa','C · Em · F · G'],['Pre-coro','Am · Em · F · Dm · G'],['Coro','C · G/B · Am · Em | F · C/E · Dm · G'],['Final','C · Em · F · G · C']] },
   { set: 3, title: 'Hysteria', artist: 'Def Leppard', key: 'E', url: 'https://www.cifraclub.com/def-leppard/hysteria/3.html', parts: [['Intro','E · Aadd9'],['Estrofa','E · Aadd9 · E · Aadd9'],['Pre-coro','C#m · A · B'],['Coro','E · A · C#m · B | A · B'],['Puente','D · G · A · E']] },
-  { set: 3, title: 'Are You Gonna Go My Way', artist: 'Lenny Kravitz', key: 'E', url: 'https://www.cifraclub.com/lenny-kravitz/are-you-gonna-go-my-way/', parts: [['Riff / estrofa','E7 (riff)'],['Respuesta','G · A · E7'],['Coro','G · A · E7 | G · A · B'],['Solo','E7 (riff)'],['Corte final','G · A · E']] },
+  { set: 3, title: 'Are You Gonna Go My Way', artist: 'Lenny Kravitz', key: 'E', url: 'https://www.guitarparty.com/songs/are-you-gonna-go-my-way/', parts: [['Riff / estrofa','E7 (riff)'],['Respuesta','G · A · E7'],['Coro','G · A · E7 | G · A · B'],['Solo','E7 (riff)'],['Corte final','G · A · E']] },
   { set: 3, title: 'Mi generación', artist: 'Poligamia', key: 'C', url: 'https://acordes.lacuerda.net/poligamia/mi_generacion.shtml', parts: [['Estrofa','C · G/B · Am · Em | F · C · G'],['Coro','Am · Em · F · C · G/B | Am · Em · F · G · C'],['Final','C · G/B · Am · Em | F · C · G']] },
   { set: 3, title: 'De música ligera', artist: 'Soda Stereo', key: 'Bm', url: 'https://www.cifraclub.com/soda-stereo/de-musica-ligera/', parts: [['Toda la canción','Bm · G · D · A'],['Corte final','Bm · G · D · A · Bm']] }
 ];
@@ -42,7 +42,8 @@ const escapeCifraHtml = value => value.replace(/[&<>"']/g, character => ({ '&': 
 
 const directSources = new Map([
   ['www.cifraclub.com', 'Cifra Club'],
-  ['acordes.lacuerda.net', 'La Cuerda']
+  ['acordes.lacuerda.net', 'La Cuerda'],
+  ['www.guitarparty.com', 'Guitar Party']
 ]);
 
 function sourceDetails(url) {

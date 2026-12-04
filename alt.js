@@ -12,7 +12,7 @@ const alternateSongs = [
   [3, 'Jump', 'Van Halen', 'https://tabs.ultimate-guitar.com/tab/van-halen/jump-chords-797197'],
   [3, 'No podrás', 'Cristian Castro', 'https://tabs.ultimate-guitar.com/tab/4257787'],
   [3, 'Hysteria', 'Def Leppard', 'https://tabs.ultimate-guitar.com/tab/def-leppard/hysteria-chords-323049'],
-  [3, 'Are You Gonna Go My Way', 'Lenny Kravitz', 'https://tabs.ultimate-guitar.com/tab/lenny-kravitz/are-you-gonna-go-my-way-chords-1805867'],
+  [3, 'Are You Gonna Go My Way', 'Lenny Kravitz', 'https://www.guitarparty.com/songs/are-you-gonna-go-my-way/'],
   [3, 'Mi generación', 'Poligamia', 'https://acordes.lacuerda.net/poligamia/mi_generacion.shtml'],
   [3, 'De música ligera', 'Soda Stereo', 'https://tabs.ultimate-guitar.com/tab/85042']
 ];
@@ -41,7 +41,8 @@ const escapeHtml = value => value.replace(/[&<>"']/g, character => ({ '&': '&amp
 const allowedSources = new Map([
   ['tabs.ultimate-guitar.com', 'Ultimate Guitar'],
   ['es.ultimate-guitar.com', 'Ultimate Guitar'],
-  ['acordes.lacuerda.net', 'La Cuerda']
+  ['acordes.lacuerda.net', 'La Cuerda'],
+  ['www.guitarparty.com', 'Guitar Party']
 ]);
 
 function sourceDetails(url) {
